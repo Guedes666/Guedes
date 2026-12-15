@@ -1,0 +1,35 @@
+name: Unpack GUEDES site package
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'GUEDES-1.3.5-13-DOCUMENTOS-SEM-DUPLICATAS.zip'
+      - '.github/workflows/unpack-guedes.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Extract site package
+        run: |
+          mkdir -p /tmp/guedes-package
+          unzip -o GUEDES-1.3.5-13-DOCUMENTOS-SEM-DUPLICATAS.zip -d /tmp/guedes-package
+          test -f /tmp/guedes-package/GUEDES-1.3.5/index.html
+          cp -a /tmp/guedes-package/GUEDES-1.3.5/. .
+      - name: Commit extracted site files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html public assets docs README.md requirements.md VERSION CHANGELOG.md architecture.md manus-routes.json
+          if git diff --cached --quiet; then
+            echo "No extracted files changed."
+          else
+            git commit -m "Unpack GUEDES 1.3.5 site package"
+            git push
+          fi
