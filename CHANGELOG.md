@@ -1,5 +1,10 @@
 # GUEDES — Changelog
 
+## 1.5.2
+- Removido o estudo NINO do portfólio público.
+- Sincronizada a entrada de publicação.
+
+
 ## 1.5.1
 - Revisão editorial do portfólio e dos registros de projetos.
 - Removidos textos autodepreciativos, ressalvas defensivas e blocos de limitações da apresentação pública.
