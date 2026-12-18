@@ -1,11 +1,11 @@
 # GUEDES — Laboratório Independente
 
-Versão 1.5.1. Aplicação estática em HTML, CSS e JavaScript nativos.
+Versão 1.5.2. Aplicação estática em HTML, CSS e JavaScript nativos.
 
 ## Execução
 Servir a pasta do projeto por HTTP estático. A entrada principal é `index.html`; a cópia de publicação está em `public/index.html`. Não há dependências, backend ou banco de dados.
 
-## Atualização 1.5.1
+## Atualização 1.5.2
 - Revisão editorial completa da apresentação pública.
 - Remoção de blocos autodepreciativos e notas defensivas dos registros de projetos.
 - Reorganização dos detalhes em visão geral, objetivo, abordagem, tecnologias, frentes desenvolvidas e direção de evolução.
