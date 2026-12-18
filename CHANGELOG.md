@@ -1,15 +1,12 @@
-## 1.3.5
-- Revisão de duplicatas: galeria consolidada em 13 documentos únicos.
-- Removidos três cartões redundantes e arquivos de imagem não utilizados.
+# GUEDES — Changelog
 
-## 1.3.4
-- Inclusão dos três certificados enviados por último.
-- Galeria ampliada de 13 para 16 documentos.
+## 1.5.1
+- Revisão editorial do portfólio e dos registros de projetos.
+- Removidos textos autodepreciativos, ressalvas defensivas e blocos de limitações da apresentação pública.
+- Detalhes de projetos reorganizados em narrativa profissional e orientada ao trabalho desenvolvido.
+- Atualizadas as descrições de Eleonor, NINO, Solana, VickyLabs, VickyAutoLabs, IoT Energy, Hardware e CyberRift.
+- Sincronizado `public/index.html` com `index.html`.
 
-# GUEDES 1.3.2
-
-- Separada a navegação de Formação e Diplomas e certificados.
-- Criada âncora direta #documentos para a galeria.
-- Identificados os 13 documentos pelas informações legíveis nas imagens.
-- Mantida ampliação individual das imagens.
-- Incluído aviso de que autenticidade e validade não foram verificadas independentemente.
+## 1.4.1
+- Portfólio ampliado com o projeto IoT Energy.
+- Contatos por e-mail e GitHub adicionados.
